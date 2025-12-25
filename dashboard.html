@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin - FourMaison</title>
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>Four<span>Admin</span></h2>
+                <button id="close-sidebar" class="mobile-only"><i class="fas fa-times"></i></button>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active"><a href="#" data-view="overview"><i class="fas fa-home"></i> Vue d'ensemble</a></li>
+                    <li><a href="#" data-view="orders"><i class="fas fa-shopping-bag"></i> Commandes <span class="badge">3</span></a></li>
+                    <li><a href="#" data-view="customers"><i class="fas fa-users"></i> Clients</a></li>
+                    <li><a href="#" data-view="products"><i class="fas fa-box"></i> Produits</a></li>
+                    <li><a href="#" data-view="analytics"><i class="fas fa-chart-line"></i> Analytiques</a></li>
+                    <li class="spacer"></li>
+                    <li><a href="#" data-view="settings"><i class="fas fa-cog"></i> Paramètres</a></li>
+                    <li><a href="index.html"><i class="fas fa-sign-out-alt"></i> Retour au site</a></li>
+                </ul>
+            </nav>
+            
+            <div class="user-profile-mini">
+                <div class="avatar">AD</div>
+                <div class="info">
+                    <span class="name">Admin</span>
+                    <span class="role">Gérant</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="top-bar">
+                <button id="sidebar-toggle"><i class="fas fa-bars"></i></button>
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input type="text" placeholder="Rechercher une commande, un client...">
+                </div>
+                <div class="top-actions">
+                    <div class="dropdown-wrapper">
+                        <button class="icon-btn" id="notif-btn"><i class="fas fa-bell"></i><span class="dot"></span></button>
+                        <div class="notifications-dropdown" id="notif-dropdown">
+                            <div class="notif-header">Notifications</div>
+                            <div class="notif-item unread">
+                                <div class="notif-icon"><i class="fas fa-shopping-basket"></i></div>
+                                <div class="notif-text">
+                                    <p>Nouvelle commande #ORD-7891</p>
+                                    <span>Il y a 5 min</span>
+                                </div>
+                            </div>
+                            <div class="notif-item">
+                                <div class="notif-icon"><i class="fas fa-user"></i></div>
+                                <div class="notif-text">
+                                    <p>Nouveau client inscrit</p>
+                                    <span>Il y a 1 heure</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="icon-btn" id="msg-btn"><i class="fas fa-envelope"></i></button>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="content-wrapper">
+                
+                <!-- VIEW: Overview -->
+                <div id="view-overview" class="view-section active">
+                    <div class="page-header">
+                        <h1>Tableau de Bord</h1>
+                        <div class="date-filter">
+                            <button class="active">Aujourd'hui</button>
+                            <button>7 jours</button>
+                            <button>30 jours</button>
+                        </div>
+                    </div>
+
+                    <!-- Stats Cards -->
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon income"><i class="fas fa-euro-sign"></i></div>
+                            <div class="stat-info">
+                                <h3>Chiffre d'affaires</h3>
+                                <p class="value">12,450 €</p>
+                                <span class="trend up"><i class="fas fa-arrow-up"></i> +15%</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon orders"><i class="fas fa-shopping-cart"></i></div>
+                            <div class="stat-info">
+                                <h3>Commandes</h3>
+                                <p class="value">48</p>
+                                <span class="trend up"><i class="fas fa-arrow-up"></i> +5%</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon customers"><i class="fas fa-user-plus"></i></div>
+                            <div class="stat-info">
+                                <h3>Nouveaux Clients</h3>
+                                <p class="value">12</p>
+                                <span class="trend down"><i class="fas fa-arrow-down"></i> -2%</span>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon pending"><i class="fas fa-clock"></i></div>
+                            <div class="stat-info">
+                                <h3>En attente</h3>
+                                <p class="value">5</p>
+                                <span class="trend neutral">Stable</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recent Orders Table -->
+                    <div class="recent-orders-section">
+                        <div class="section-header">
+                            <h2>Commandes Récentes</h2>
+                            <button class="view-all-btn" onclick="navigateTo('orders')">Tout voir</button>
+                        </div>
+                        
+                        <div class="table-container">
+                            <table class="dashboard-table">
+                                <thead>
+                                    <tr>
+                                        <th>ID Commande</th>
+                                        <th>Client</th>
+                                        <th>Produit</th>
+                                        <th>Date</th>
+                                        <th>Montant</th>
+                                        <th>Statut</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="orders-table-body">
+                                    <!-- Data will be populated by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- VIEW: Orders (Full List) -->
+                <div id="view-orders" class="view-section" style="display: none;">
+                    <div class="page-header">
+                        <h1>Toutes les Commandes</h1>
+                    </div>
+                    <div class="recent-orders-section">
+                        <div class="table-container">
+                            <table class="dashboard-table">
+                                <thead>
+                                    <tr>
+                                        <th>ID Commande</th>
+                                        <th>Client</th>
+                                        <th>Produit</th>
+                                        <th>Date</th>
+                                        <th>Montant</th>
+                                        <th>Statut</th>
+                                        <th>Action</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="all-orders-table-body">
+                                    <!-- Populated by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- VIEW: Settings -->
+                <div id="view-settings" class="view-section" style="display: none;">
+                     <div class="page-header">
+                        <h1>Paramètres</h1>
+                    </div>
+                    <div class="settings-container">
+                        <form id="settings-form" class="settings-form">
+                            <div class="form-group">
+                                <label>Nom de la boutique</label>
+                                <input type="text" id="shopName" value="FourMaison">
+                            </div>
+                            <div class="form-group">
+                                <label>Email Admin</label>
+                                <input type="email" id="adminEmail" value="admin@fourmaison.fr">
+                            </div>
+                            <div class="form-group">
+                                <label class="toggle-label">
+                                    <input type="checkbox" checked> Recevoir une alerte par email à chaque commande
+                                </label>
+                            </div>
+                            <button type="submit" class="btn-save">Enregistrer les modifications</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <!-- Order Details Modal -->
+    <div id="order-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-order-id">Commande #</h2>
+                <span class="close-modal">&times;</span>
+            </div>
+            <div class="modal-body" id="modal-order-details">
+                <!-- Details injected by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast">Modifications enregistrées !</div>
+        </main>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FourMaison - Vente de Fours de Maison Premium en France</title>
+    <meta name="description" content="FourMaison, spécialiste français de fours haut de gamme. Livraison gratuite, garantie 2 ans, service client expert. Large choix de fours électriques, gaz, vapeur et pizza.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header id="main-header" class="header">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <h2>Four<span>Maison</span></h2>
+            </a>
+            
+            <button class="mobile-toggle" id="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link active">Accueil</a></li>
+                <li class="nav-item"><a href="products.html" class="nav-link">Nos Fours</a></li>
+                <li class="nav-item"><a href="#why-us" class="nav-link">Pourquoi Nous</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="header-actions">
+                <button class="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-slideshow" id="hero-slideshow"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>La Référence du Four Moderne</h1>
+            <p>Performance, Design et Simplicité pour votre cuisine.</p>
+            <a href="products.html" class="btn btn-primary">Voir le Catalogue</a>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="why-us" class="why-us section-padding">
+        <div class="container">
+            <header class="section-header">
+                <h2 class="section-title">Pourquoi Choisir FourMaison ?</h2>
+                <p>L'excellence du service pour une cuisine sans compromis</p>
+            </header>
+            
+            <div class="why-us-grid">
+                <div class="why-us-item">
+                    <div class="why-us-icon"><i class="fas fa-shipping-fast"></i></div>
+                    <h3>Livraison Gratuite</h3>
+                    <p>Partout en France métropolitaine sous 2 à 5 jours</p>
+                </div>
+                <div class="why-us-item">
+                    <div class="why-us-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Garantie 2-3 Ans</h3>
+                    <p>Tous nos produits sont garantis constructeur</p>
+                </div>
+                <!-- ... other items ... -->
+                <div class="why-us-item">
+                    <div class="why-us-icon"><i class="fas fa-headset"></i></div>
+                    <h3>SAV Réactif</h3>
+                    <p>Notre équipe vous répond sous 24h, 6j/7</p>
+                </div>
+                <div class="why-us-item">
+                    <div class="why-us-icon"><i class="fas fa-medal"></i></div>
+                    <h3>Expertise Reconnue</h3>
+                    <p>20 ans d'expérience dans l'électroménager</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Notre Sélection de Fours</h2>
+            <p class="section-subtitle">Des fours de qualité professionnelle pour votre cuisine</p>
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be loaded here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="reviews section-padding">
+        <div class="container">
+            <header class="section-header">
+                <h2 class="section-title">Ce Que Disent Nos Clients</h2>
+                <p>La satisfaction de nos chefs à domicile est notre priorité</p>
+            </header>
+            
+            <div class="reviews-grid">
+                <!-- Reviews content preserved but container improved -->
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Excellent service ! Mon four électrique est arrivé en parfait état. L'installation s'est faite sans problème. Je recommande vivement FourMaison."</p>
+                    <div class="review-author">
+                        <strong>Marie Dubois</strong>
+                        <span>Paris - Décembre 2024</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Très satisfait de mon four à pizza professionnel. La qualité est au rendez-vous et le service client est top. Livraison rapide en 3 jours."</p>
+                    <div class="review-author">
+                        <strong>Jean-Pierre Martin</strong>
+                        <span>Lyon - Novembre 2024</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text">"Le four combiné vapeur est exceptionnel ! Cuisson parfaite à chaque fois. Le prix est justifié par la qualité. Service après-vente très réactif."</p>
+                    <div class="review-author">
+                        <strong>Sophie Laurent</strong>
+                        <span>Marseille - Décembre 2024</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">Questions Fréquentes</h2>
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> Quelle est la zone de livraison ?</h3>
+                    <p>Nous livrons gratuitement dans toute la France métropolitaine. Pour la Corse et les DOM-TOM, contactez-nous pour un devis personnalisé.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> Proposez-vous l'installation ?</h3>
+                    <p>Oui, nous proposons un service d'installation professionnel par nos partenaires agréés. Tarif sur demande selon votre région.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> Quels sont les moyens de paiement ?</h3>
+                    <p>Nous acceptons : Carte Bancaire (Visa, Mastercard), PayPal, virement bancaire et paiement en 3x sans frais (à partir de 300€).</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> Quelle est la garantie sur les produits ?</h3>
+                    <p>Tous nos fours bénéficient d'une garantie constructeur de 2 à 3 ans selon les modèles. Extension de garantie disponible.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> Puis-je retourner un produit ?</h3>
+                    <p>Oui, vous disposez de 30 jours pour retourner votre produit s'il ne vous convient pas, dans son emballage d'origine et en parfait état.</p>
+                </div>
+                <div class="faq-item">
+                    <h3><i class="fas fa-question-circle"></i> Quel délai de livraison ?</h3>
+                    <p>Les délais varient de 24h à 5 jours selon les produits. Le délai est précisé sur chaque fiche produit. Livraison avec RDV.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Votre Panier</h3>
+                <button class="close-cart">&times;</button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <!-- Cart items will be loaded here -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <strong>Total: <span id="cart-total">0€</span></strong>
+                </div>
+                <button class="checkout-btn">Commander</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Modal -->
+    <div class="product-modal" id="product-modal">
+        <div class="product-modal-content">
+            <button class="close-modal">&times;</button>
+            <div id="product-modal-body">
+                <!-- Product details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about section-padding">
+        <!-- Content preserved -->
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text-card">
+                    <header class="section-header" style="text-align: left; margin-bottom: 24px;">
+                        <h2 class="section-title">À propos de FourMaison</h2>
+                        <p>Votre partenaire de confiance depuis 2004</p>
+                    </header>
+                    <p><strong>Spécialiste de la vente de fours et d'électroménager de cuisine en France.</strong></p>
+                    <p>Nous proposons une sélection rigoureuse d'appareils de qualité professionnelle pour répondre à tous vos besoins culinaires. Notre expertise de plus de 20 ans nous permet de vous conseiller et de vous accompagner dans le choix du four parfait.</p>
+                </div>
+                <div class="about-stats-card">
+                    <div class="stat">
+                        <strong>2500+</strong>
+                        <span>Clients Satisfaits</span>
+                    </div>
+                    <div class="stat">
+                        <strong>20</strong>
+                        <span>Années d'Expérience</span>
+                    </div>
+                    <div class="stat">
+                        <strong>98%</strong>
+                        <span>Satisfaction Client</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding" style="padding-top: 0;">
+        <div class="container">
+            <header class="section-header">
+                <h2 class="section-title">Contactez-nous</h2>
+                <p>Projet de cuisine ? Besoin d'un conseil ?</p>
+            </header>
+            <div class="contact-container">
+                <div class="contact-card">
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" class="form-input" placeholder=" " required>
+                            <label class="form-label">Votre Nom</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-input" placeholder=" " required>
+                            <label class="form-label">Votre Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-input" placeholder=" " required>
+                            <label class="form-label">Motif (Devis, Question, SAV)</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea class="form-input" rows="4" placeholder=" " required style="resize: none;"></textarea>
+                            <label class="form-label">Votre Message</label>
+                        </div>
+                        <button type="submit" class="submit-btn">ENVOYER LE MESSAGE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>FourMaison</h3>
+                    <p>Votre spécialiste en fours et électroménager de cuisine depuis 2004. Qualité, expertise et service client d'exception.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Nos Services</h3>
+                    <ul>
+                        <li><a href="#products">Catalogue Produits</a></li>
+                        <li><a href="#">Installation Professionnelle</a></li>
+                        <li><a href="#">Service Après-Vente</a></li>
+                        <li><a href="#">Extension de Garantie</a></li>
+                        <li><a href="#">Financement 3x sans frais</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Informations</h3>
+                    <ul>
+                        <li><a href="#about">À Propos</a></li>
+                        <li><a href="#">Mentions Légales</a></li>
+                        <li><a href="#">CGV</a></li>
+                        <li><a href="#">Politique de Confidentialité</a></li>
+                        <li><a href="#">Livraison & Retours</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 45 Avenue des Champs-Élysées<br>75008 Paris, France</li>
+                        <li><i class="fas fa-phone"></i> +33 1 42 56 78 90</li>
+                        <li><i class="fas fa-envelope"></i> contact@fourmaison.fr</li>
+                        <li><i class="fas fa-clock"></i> Lun-Ven: 9h-18h<br>Sam: 10h-17h</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>&copy; 2024 FourMaison. Tous droits réservés.</p>
+                    <p>SIRET: 123 456 789 00012 | TVA: FR12 123456789</p>
+                </div>
+                <div class="footer-payment">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fas fa-lock"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
